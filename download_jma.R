@@ -14,8 +14,8 @@ cat("Start:", format(now_utc, "%Y-%m-%d %H:%M:%S"), "\n", file = log_file, appen
 downloaded <- 0
 
 # --- ЧАСТЬ 1: Приземные карты (JCIasas, JCIspas) из list.json ---
-list_url <- "https://jma.go.jp"
-png_base <- "https://jma.go.jp"
+list_url <- paste0("https://www.jma.go.jp", "/bosai/weather_map/data/list.json")
+png_base <- paste0("https://www.jma.go.jp", "/bosai/weather_map/data/png/")
 
 
 resp <- tryCatch(GET(list_url, user_agent(ua), timeout(15)), error = function(e) NULL)
