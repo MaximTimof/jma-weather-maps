@@ -17,6 +17,7 @@ downloaded <- 0
 list_url <- "https://jma.go.jp"
 png_base <- "https://jma.go.jp"
 
+
 resp <- tryCatch(GET(list_url, user_agent(ua), timeout(15)), error = function(e) NULL)
 if (!is.null(resp) && status_code(resp) == 200) {
   json_data <- fromJSON(content(resp, as = "text", encoding = "UTF-8"))
@@ -45,6 +46,7 @@ if (!is.null(resp) && status_code(resp) == 200) {
 # --- ЧАСТЬ 2: Высотные и прогностические карты (PDF из /bosai/numericmap/data/nwpmap/) ---
 nwp_base <- "https://www.jma.go.jp/bosai/numericmap/data/nwpmap/"
 
+                 
 # Коды из вашего списка в нижнем регистре + суффиксы сроков (00 и 12 UTC)
 nwp_files <- c(
   "auas85_00.pdf", "auas85_12.pdf",
