@@ -33,7 +33,6 @@
 | AUPQ35 | `aupq35` | Азия, 500/300 hPa |
 
 ## Структура репозитория
-.
 ├── .github/
 │ └── workflows/
 │ └── download-jma.yml # GitHub Actions workflow
