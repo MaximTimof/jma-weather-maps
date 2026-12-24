@@ -2,3 +2,60 @@ Start: 2026-12-24 05:34:02
 Total downloaded: 0 
 Start: 2026-12-24 05:39:32 
 Total downloaded: 0 
+Start: 2026-12-24 06:12:44 
+Downloaded PNG: 20261221051230_0_Z__C_010000_20261221030000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221080200_0_Z__C_010000_20261221060000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221110031_0_Z__C_010000_20261221090000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221141400_0_Z__C_010000_20261221120000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221200131_0_Z__C_010000_20261221180000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221230100_0_Z__C_010000_20261221210000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222020930_0_Z__C_010000_20261222000000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222050031_0_Z__C_010000_20261222030000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222081500_0_Z__C_010000_20261222060000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222111400_0_Z__C_010000_20261222090000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222141501_0_Z__C_010000_20261222120000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222201400_0_Z__C_010000_20261222180000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222230701_0_Z__C_010000_20261222210000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223020630_0_Z__C_010000_20261223000000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223050530_0_Z__C_010000_20261223030000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223080631_0_Z__C_010000_20261223060000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223110030_0_Z__C_010000_20261223090000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223140530_0_Z__C_010000_20261223120000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223200500_0_Z__C_010000_20261223180000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223230030_0_Z__C_010000_20261223210000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261224021131_0_Z__C_010000_20261224000000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261224050900_0_Z__C_010000_20261224030000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221024001_0_Z__C_010000_20261221000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221082130_0_Z__C_010000_20261221060000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221143730_0_Z__C_010000_20261221120000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261221202301_0_Z__C_010000_20261221180000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222023330_0_Z__C_010000_20261222000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222084030_0_Z__C_010000_20261222060000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222144031_0_Z__C_010000_20261222120000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261222204131_0_Z__C_010000_20261222180000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223022900_0_Z__C_010000_20261223000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223082701_0_Z__C_010000_20261223060000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223142801_0_Z__C_010000_20261223120000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261223203101_0_Z__C_010000_20261223180000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261224023530_0_Z__C_010000_20261224000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Not found / skipped: auas85_00.pdf 
+Not found / skipped: auas85_12.pdf 
+Not found / skipped: auas50_00.pdf 
+Not found / skipped: auas50_12.pdf 
+Not found / skipped: auas70_00.pdf 
+Not found / skipped: auas70_12.pdf 
+Not found / skipped: feas50_00.pdf 
+Downloaded PDF: 20261224_feas50_12.pdf 
+Not found / skipped: auxfe5078_00.pdf 
+Not found / skipped: auxfe5078_12.pdf 
+Not found / skipped: auxft8520_00.pdf 
+Not found / skipped: auxft8520_12.pdf 
+Not found / skipped: fixas504_00.pdf 
+Not found / skipped: fixas504_12.pdf 
+Not found / skipped: fixas507_00.pdf 
+Not found / skipped: fixas507_12.pdf 
+Not found / skipped: fixas787_00.pdf 
+Not found / skipped: fixas787_12.pdf 
+Downloaded PDF: 20261224_aupq35_00.pdf 
+Downloaded PDF: 20261224_aupq35_12.pdf 
+Total downloaded: 38 
