@@ -33,16 +33,19 @@
 | AUPQ35 | `aupq35` | Азия, 500/300 hPa |
 
 ## Структура репозитория
+```
+.
 ├── .github/
-│ └── workflows/
-│ └── download-jma.yml # GitHub Actions workflow
-├── download_jma.R # R-скрипт загрузки
-├── maps_archive/ # Архив карт по датам
-│ └── YYYY-MM-DD/
-│ ├── *.png
-│ ├── *.pdf
-│ └── download_log.txt
+│   └── workflows/
+│       └── download-jma.yml   # GitHub Actions workflow
+├── download_jma.R             # R-скрипт загрузки
+├── maps_archive/              # Архив карт по датам
+│   └── YYYY-MM-DD/
+│       ├── *.png
+│       ├── *.pdf
+│       └── download_log.txt
 └── README.md
+```
 
 
 ## Как это работает
