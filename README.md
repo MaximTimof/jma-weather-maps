@@ -77,6 +77,6 @@
 https://www.jma.go.jp/bosai/weather_map/
 
 Лицензия: Public Data License 1.0 (совместима с CC BY 4.0)
-https://www.jma.go.jp/jma/en/Activities/terms_of_use.html
+https://www.jma.go.jp/jma/kishou/info/coment.html
 
 出典：気象庁ホームページ (https://www.jma.go.jp/bosai/weather_map/)
