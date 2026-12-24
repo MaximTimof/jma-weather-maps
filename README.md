@@ -33,3 +33,45 @@
 | AUPQ35 | `aupq35` | Азия, 500/300 hPa |
 
 ## Структура репозитория
+.
+├── .github/
+│ └── workflows/
+│ └── download-jma.yml # GitHub Actions workflow
+├── download_jma.R # R-скрипт загрузки
+├── maps_archive/ # Архив карт по датам
+│ └── YYYY-MM-DD/
+│ ├── *.png
+│ ├── *.pdf
+│ └── download_log.txt
+└── README.md
+
+
+## Как это работает
+
+1. GitHub Actions запускается по расписанию (`cron: '0 2 * * *'`, UTC 02:00).
+2. Устанавливается R и пакеты `httr`, `jsonlite`, `stringr`.
+3. Запускается `download_jma.R`:
+   - получает список актуальных PNG-файлов из `list.json`;
+   - скачивает ASAS и SPAS;
+   - пытается скачать PDF-карты верхних слоёв по шаблону имён;
+   - сохраняет всё в `maps_archive/YYYY-MM-DD/`.
+4. Workflow коммитит новые файлы и пушит их обратно в репозиторий.
+
+## Ручной запуск
+
+Вкладка **Actions** → **Download JMA Charts** → **Run workflow**.
+
+## Ограничения
+
+- `list.json` содержит только ASAS и SPAS. Карты верхних слоёв (850/500/300 hPa и т.д.) в нём отсутствуют.
+- PDF-карты верхних слоёв скачиваются по шаблону `{YYYYMMDD}_{код}_{00|12}.pdf`; часть из них может быть недоступна в момент запуска.
+- Карта 100 hPa в официальном списке JMA отсутствует; ближайшая — 200 hPa (`AUXT8520`, PDF).
+- GitHub Actions может задерживать запуск по расписанию на несколько минут.
+
+## Источники
+
+- [JMA Weather Maps](https://www.jma.go.jp/bosai/weather_map/)
+- [JMA Numerical Forecast Maps](https://www.jma.go.jp/bosai/numericmap/)
+- [Спецификация имён файлов JMA](https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html) (формат `Z__C_RJTD_...`)
+
+  ![Пример ASAS](maps_archive/2026-12-24/20261224023530_0_Z__C_010000_20261224000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png)
