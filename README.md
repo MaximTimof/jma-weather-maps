@@ -70,10 +70,13 @@
 - Карта 100 hPa в официальном списке JMA отсутствует; ближайшая — 200 hPa (`AUXT8520`, PDF).
 - GitHub Actions может задерживать запуск по расписанию на несколько минут.
 
-## Источники
 
-- [JMA Weather Maps](https://www.jma.go.jp/bosai/weather_map/)
-- [JMA Numerical Forecast Maps](https://www.jma.go.jp/bosai/numericmap/)
-- [Спецификация имён файлов JMA](https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html) (формат `Z__C_RJTD_...`)
+## Источник данных и лицензия
 
-  ![Пример ASAS](maps_archive/2026-12-24/20261224023530_0_Z__C_010000_20261224000000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png)
+Данные получены с сайта Японского метеорологического агентства (JMA):
+https://www.jma.go.jp/bosai/weather_map/
+
+Лицензия: Public Data License 1.0 (совместима с CC BY 4.0)
+https://www.jma.go.jp/jma/en/Activities/terms_of_use.html
+
+出典：気象庁ホームページ (https://www.jma.go.jp/bosai/weather_map/)
